@@ -1,0 +1,12 @@
+forged_at: '2026-05-05T11:28:08.064193+00:00'
+forge_version: 0.1.0
+root_locator: base_rust
+ancestry:
+- locator: base_rust
+  version: sha256:3b82334f7c495c8b2019e56cabde5718df9a053b8c041094f23127d87ab8ba20
+answers: &id001
+  project_meta:
+    name:
+      value: bare-fft
+required_context:
+  components: *id001

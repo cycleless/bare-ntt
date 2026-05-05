@@ -1,0 +1,23 @@
+archive_signature = "ctEyTyuNMAfoMYufvB7d7hPGvBWpJzamK8N3cy1nqopvk58M7eW6EmwfQ16CsUi1z7SDohf1W4XyANk7u6wJS2i"
+author_signature = "4X3CHVZdffj1oNqnCAQNMVGp1wjgbiuuiJupc78uzX6ktpwkyQVcSzALyJ5CFoyUZCFYERKbmqxxSJHtJhDAwPz3"
+config_signature = "3YntsMzgwaDkQ8RoLaTGfXEhyBnEXvxtK2svDxvtgUhu2iohUM6H6EHqJr5kPSWTfCgtoLWEtbzCbznZt6bw9sQq"
+module_signature = "4zTdCZvVUYmZBRRUkVk8FNMGfCZKivFeHobrEymcJbxGg6HiGrshJst8c6A3tLDY7jiDwAKjw7fDm6hP7sqtbsm2"
+modules = ["yamltools", "configtools"]
+name = "rust-gitignore"
+tags = ["rustgitignore", "ignoring-rust-git", "rs-gitignore"]
+timestamp = "2026-02-02T07:45:05Z"
+version_config = "v1-0-2"
+version_gnosis = "v1-0-1"
+version_module = "v1-0-0"
+
+[[contacts]]
+  Protocol = "name"
+  Connect = "BlueSM"
+
+[[contacts]]
+  Protocol = "telegram"
+  Connect = "@tetazina111"
+
+[[locations]]
+  Protocol = "file"
+  Connect = "~/.gnosis/gnosis/"

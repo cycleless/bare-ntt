@@ -1,0 +1,14 @@
+archive_signature = ""
+author_signature = ""
+config_signature = ""
+module_signature = ""
+modules = ["rust-gitignore==v1-0-0"]
+name = "bare-fft"
+timestamp = "2026-05-05T11:28:07Z"
+version_config = "v1-0-2"
+version_gnosis = "v1-0-1"
+version_module = "v1-0-0"
+
+[[locations]]
+  Protocol = "file"
+  Connect = "./"

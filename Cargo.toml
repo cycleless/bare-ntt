@@ -1,0 +1,27 @@
+
+[package]
+name = "bare-ntt"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-allocation, div-free, bare-metal NTT over the Goldilocks field."
+license = "AGPL-3.0-only"
+keywords = ["math", "no_std", "ntt", "fft", "goldilocks"]
+categories = ["mathematics", "no-std", "science", "hardware-support"]
+repository = "https://github.com/cycleless/bare-ntt"
+
+
+[dependencies]
+
+[[bin]]
+name = "bare-fft"
+path = "src/cmd/main.rs"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
+
